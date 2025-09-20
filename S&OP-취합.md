@@ -34,6 +34,7 @@ Sub ConsolidateFourFiles()
     Next i
 
     MsgBox "완료! 총 " & nextRow - 2 & "개 행이 취합되었습니다.", vbInformation
+End Sub
 
 Private Sub ProcessSingleRaw(folderPath As String, _
                              pattern As String, _
